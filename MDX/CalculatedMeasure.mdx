@@ -1,0 +1,67 @@
+﻿/*
+The CALCULATE command controls the aggregation of leaf cells in the cube.
+If the CALCULATE command is deleted or modified, the data within the cube is affected.
+You should edit this command only if you manually specify how the cube is aggregated.
+*/
+CALCULATE;
+
+// Thời gian delay khởi hành trung bình = (tổng thời gian delay khởi hành) / (tổng số chuyến bay)
+CREATE MEMBER CURRENTCUBE.[Measures].[Avg Departure Delay]
+AS
+    IIF(
+        [Measures].[Total Flights] = 0,
+        NULL,
+        [Measures].[Total Departure Delay] / [Measures].[Total Flights]
+    ),
+FORMAT_STRING = "#,##0.00",
+VISIBLE = 1;
+
+// Thời gian delay đến nơi trung bình = (tổng thời gian delay đến nơi) / (tổng số chuyến bay)
+CREATE MEMBER CURRENTCUBE.[Measures].[Avg Arrival Delay]
+AS
+    IIF(
+        [Measures].[Total Flights] = 0,
+        NULL,
+        [Measures].[Total Arrival Delay] / [Measures].[Total Flights]
+    ),
+FORMAT_STRING = "#,##0.00",
+VISIBLE = 1;
+
+// Tỉ lệ hủy chuyến = ( Tổng chuyến bay bị hủy ) / ( Tổng số chuyến bay)
+CREATE MEMBER CURRENTCUBE.[Measures].[Cancel Rate (%)]
+AS
+    IIF(
+        [Measures].[Total Flights] = 0,
+        NULL,
+        [Measures].[Total Cancelled Flights] / [Measures].[Total Flights]
+    ),
+FORMAT_STRING = "Percent",
+VISIBLE = 1;
+
+// Tỉ lệ lý do hủy chuyến = ( Tổng chuyến bay bị hủy theo lý do ) / ( Tổng chuyến bay bị hủy )
+CREATE MEMBER CURRENTCUBE.[Measures].[Cancel Reason Rate (%)]
+AS
+    IIF(
+        [Measures].[Total Cancelled Flights] = 0,
+        NULL,
+        [Measures].[Total Cancelled Flights]
+        /
+        (
+            [Measures].[Total Cancelled Flights],
+            [Dim Cancellation Reason].[Cancel Description].[All]
+        )
+    ),
+FORMAT_STRING = "Percent",
+VISIBLE = 1;
+
+// Tỉ lệ chuyến bay đúng giờ (OTP) = [( Tổng số chuyến bay)-( Tổng chuyến bay bị hủy )] / ( Tổng số chuyến bay)
+CREATE MEMBER CURRENTCUBE.[Measures].[OTP (%)]
+AS
+    IIF(
+        [Measures].[Total Flights] = 0,
+        NULL,
+        ( [Measures].[Total Flights] - [Measures].[Total Cancelled Flights] )
+        / [Measures].[Total Flights]
+    ),
+FORMAT_STRING = "Percent",
+VISIBLE = 1

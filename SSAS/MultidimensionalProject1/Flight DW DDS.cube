@@ -1,0 +1,568 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="78566ed8-8eda-4651-b66e-91b4f5d7b612" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Flight DW DDS</ID>
+  <Name>Flight DW DDS</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="26" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1266" scrolltop="-1508" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="18838" y="18891" backcolor="2434342" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="0100000090019e330100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Airline" left="9415" top="11679" logicalid="13" controlid="1" masterid="0" hint1="0" hint2="0" width="3863" height="3572" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000170f0000f40d0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Airline" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Cancellation_Reason" left="12599" top="5839" logicalid="14" controlid="2" masterid="0" hint1="0" hint2="0" width="3651" height="1879" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000430e000057070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Cancellation_Reason" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Aircraft" left="6714" top="0" logicalid="15" controlid="3" masterid="0" hint1="0" hint2="0" width="3000" height="1879" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000057070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Aircraft" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Airport" left="3152" top="11679" logicalid="16" controlid="4" masterid="0" hint1="0" hint2="0" width="3863" height="3995" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000170f00009b0f0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Airport" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Fact_Flight" left="6478" top="4315" logicalid="17" controlid="5" masterid="0" hint1="0" hint2="0" width="3969" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000810f000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Fact_Flight" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Date" left="20" top="4279" logicalid="18" controlid="6" masterid="0" hint1="0" hint2="0" width="3810" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000e20e000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Date" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-1266</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-1508</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>75</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="df713692-265a-46c1-bc6a-816343f5264d">
+      <ID>Dim Date</ID>
+      <Name>Dim Date</Name>
+      <DimensionID>Dim Date</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="6766471c-265c-45a7-982b-11416eb2b89d">
+          <AttributeID>Date Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ede3a8f8-1bec-457d-9bc5-aa636cff693b">
+          <AttributeID>Year</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="be260cdd-0ed8-4b79-9ef9-24d0aeaf3949">
+          <AttributeID>Month</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0254856c-6c9b-4d69-8203-8f92191e3eb5">
+          <AttributeID>Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f2aea06b-d78e-4d96-af37-bc1e4db0924c">
+          <AttributeID>Quarter</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="287a798b-3ded-4793-b34b-a17fc60458a7">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="eb7d12b6-8945-4bbe-b861-d9cdabc2bb8d">
+      <ID>Dim Aircraft</ID>
+      <Name>Dim Aircraft</Name>
+      <DimensionID>Dim Aircraft</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="cc4de247-e65b-45d0-8f88-e23c2d7c3e61">
+          <AttributeID>Aircraft Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f606dfcd-8ba2-4cd3-9e9f-eadfa04a27e0">
+          <AttributeID>Tail Number</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="ca575061-7412-451c-917a-987b1e184113">
+      <ID>Dest Airport</ID>
+      <Name>Dest Airport</Name>
+      <DimensionID>Dim Airport</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="6e0e551f-9a56-4845-94aa-060c12657cc8">
+          <AttributeID>Airport Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3caec37f-aada-44aa-a645-b93fc66a4aca">
+          <AttributeID>Airport NK</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a2588ecb-b30f-4f93-b57f-152153ce1157">
+          <AttributeID>Airport Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9323be99-07a3-4fb8-9673-b35c368c25e9">
+          <AttributeID>Location Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a7cd19a3-0382-4c2b-8734-a2c5e324f5ed">
+          <AttributeID>Is Current</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="06f34df8-ec78-413f-9fb2-7dd2d4d6d167">
+          <AttributeID>Effective From Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1c71773f-2869-4c82-a2da-78d8650f9270">
+          <AttributeID>Effective To Date</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="c653084a-c356-4a98-8049-e2ad7908bd5b">
+      <ID>Dim Cancellation Reason</ID>
+      <Name>Dim Cancellation Reason</Name>
+      <DimensionID>Dim Cancellation Reason</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="a6d5b4c3-24aa-435d-a235-215c54f5859e">
+          <AttributeID>Cancel Code</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="884c655e-bb03-49ed-8c27-f84210e0b048">
+          <AttributeID>Cancel Description</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="91b74ded-4f75-4a4f-a1d6-ca06da3b0677">
+      <ID>Dim Airline</ID>
+      <Name>Dim Airline</Name>
+      <DimensionID>Dim Airline</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="ba82982f-b05d-4ee2-80fb-34197aee6538">
+          <AttributeID>Airline Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="90d5864b-1773-49f8-a668-dfddee355deb">
+          <AttributeID>Airline NK</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="fa6f68bd-5832-434e-9dd0-47820febafd2">
+          <AttributeID>Airline Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4a85691b-34e2-4c11-8095-a9a1034b699c">
+          <AttributeID>Is Current</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="bb3c13eb-a8f8-44a3-adaf-d966b63e0e6f">
+          <AttributeID>Effective From Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="545ff603-2aea-4f2d-ab30-dee23c5fc964">
+          <AttributeID>Effective To Date</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="e16e02b1-6de6-42f5-add4-9de66797f3d4">
+      <ID>Origin Airport</ID>
+      <Name>Origin Airport</Name>
+      <DimensionID>Dim Airport</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="c746ebf0-60dc-4b25-aa02-0f723d3cfe74">
+          <AttributeID>Airport Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c14a412b-5c66-4561-bbe5-765971c9f07e">
+          <AttributeID>Airport NK</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="064207cc-62c5-4d43-997e-e4dd4e82a4b1">
+          <AttributeID>Airport Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="eb7cb871-fa4b-4651-b0b7-8eb12048b4e6">
+          <AttributeID>Location Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5a9a696f-cccc-4d4c-8376-26539291a81a">
+          <AttributeID>Is Current</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="223c4a39-47b8-46c1-9099-cbd123ddd348">
+          <AttributeID>Effective From Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6eb73012-31d8-4082-9021-be1a41416fcf">
+          <AttributeID>Effective To Date</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="6a51b0fb-8006-4237-8c4a-8fcf580f64ec">
+      <ID>Fact Flight</ID>
+      <Name>Fact Flight</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="09d14451-611b-4271-9ad0-a971f2100a62">
+          <ID>Count Flight</ID>
+          <Name>Total Flights</Name>
+          <Source dwd:design-time-name="bc92c5d9-dc79-41a9-b76a-d028a9df3e99">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="7376f16c-eaa7-4fb2-a5f0-60077bf88c35">
+              <TableID>dbo_Fact_Flight</TableID>
+              <ColumnID>Count_Flight</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="1f460c74-5c51-42fc-8370-e8d4fbb00757">
+          <ID>Distance</ID>
+          <Name>Distance</Name>
+          <Source dwd:design-time-name="63b82644-3ac5-409c-8afb-e68f65ebdb49">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="65783a49-ab7d-4acc-95f8-6ac9e1e5d800">
+              <TableID>dbo_Fact_Flight</TableID>
+              <ColumnID>Distance</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="5dd299a3-3353-4d38-8736-df8532819397">
+          <ID>Fact Flight Count</ID>
+          <Name>Fact Flight Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="5429d066-59f3-4a7d-bc87-57d1f007c4da">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="45eb7ae5-92c0-4617-9421-bf1cd07914b4">
+              <TableID>dbo_Fact_Flight</TableID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="6d9d627b-9cc6-498f-b0fd-ebb21a901293">
+          <ID>Cancelled Flag</ID>
+          <Name>Total Cancelled Flights</Name>
+          <Source dwd:design-time-name="12408a8f-0527-4d01-bf47-d8e0c2c418d8">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="b3c290fe-2fc2-4dfc-9767-cd9c4a352e27">
+              <TableID>dbo_Fact_Flight</TableID>
+              <ColumnID>Cancelled_Flag</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="1d9085ce-7875-4bf7-bfbb-ec55361a9e90">
+          <ID>Departure Delay</ID>
+          <Name>Total Departure Delay</Name>
+          <Source dwd:design-time-name="bf1e52dc-cfed-4c6e-8f70-70d2ffde75aa">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="1544ed77-4a02-4070-9841-18b4438ed69d">
+              <TableID>dbo_Fact_Flight</TableID>
+              <ColumnID>Departure_Delay</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="e5de0ce6-bba9-4821-9234-385b588748f8">
+          <ID>Arrival Delay</ID>
+          <Name>Total Arrival Delay</Name>
+          <Source dwd:design-time-name="f93c104f-e8ae-4c47-ba66-188ab7ff5038">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="bcfd5974-89ed-4767-9594-977149d43f55">
+              <TableID>dbo_Fact_Flight</TableID>
+              <ColumnID>Arrival_Delay</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="b3aaef25-c4c4-493a-9b70-f798db139ccc">
+          <ID>Is Delay 15</ID>
+          <Name>Total Delay 15</Name>
+          <Source dwd:design-time-name="c607c8f4-adf8-479a-9a33-494d4c97ad84">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="d15338a2-eab2-4a6a-95e2-3389fc7d34f2">
+              <TableID>dbo_Fact_Flight</TableID>
+              <ColumnID>Is_Delay_15</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="a3981e23-2812-4383-b3c3-961a99852b79">
+          <ID>Is Deplay</ID>
+          <Name>Total Deplay Flight</Name>
+          <Source dwd:design-time-name="11a645cb-9caa-4a16-94a4-38d7974967c1">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="f9239dce-3668-4fc5-afaf-813aa0a96590">
+              <TableID>dbo_Fact_Flight</TableID>
+              <ColumnID>Is_Deplay</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="5ab17572-70a8-4574-b2a8-2b5b179676c0">
+          <CubeDimensionID>Dim Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="18e03ee6-2566-4a28-9689-9d64d9814af4">
+              <AttributeID>Date Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="b424cb0a-3bf4-4692-a3ea-775d78f98bce">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="86695ac0-f08d-4897-8318-422966c5d5a4">
+                    <TableID>dbo_Fact_Flight</TableID>
+                    <ColumnID>Date_Key</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="0e17a3c4-ba22-4901-b503-d8f0427110c8">
+          <CubeDimensionID>Dim Aircraft</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="8dc3e912-4ebb-450c-b473-afc7fc93faaf">
+              <AttributeID>Aircraft Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="c015ceaf-07d9-48b3-b32d-38d7709b87f7">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="489b6aa0-47b6-41c3-a2b3-d22374263b01">
+                    <TableID>dbo_Fact_Flight</TableID>
+                    <ColumnID>Aircraft_Key</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="dff455b0-ea43-42f5-9293-4600ae58c465">
+          <CubeDimensionID>Dest Airport</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="4cab876d-855c-4c1f-bf08-a30a528d1583">
+              <AttributeID>Airport Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="e81211de-e187-4723-9cb4-de9b3ae07324">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="36c537e1-b2f7-47e6-be40-93a0a9569d6e">
+                    <TableID>dbo_Fact_Flight</TableID>
+                    <ColumnID>Dest_Airport_Key</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="249f024e-c22b-48fe-a248-567805803924">
+          <CubeDimensionID>Dim Cancellation Reason</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="a8adbcd9-1787-4321-b8ba-ac8f1fed89cb">
+              <AttributeID>Cancel Code</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="756ded96-7bb3-4726-b203-b9953768e796">
+                  <DataType>WChar</DataType>
+                  <DataSize>5</DataSize>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="86757952-2f1c-4d36-9fc1-45332df2ffac">
+                    <TableID>dbo_Fact_Flight</TableID>
+                    <ColumnID>Cancel_Code</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="e8acf87d-1b92-4b9b-9c1f-0bb2a5aad202">
+          <CubeDimensionID>Dim Airline</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="bfa95889-fc5c-4378-a516-94bbef7b5d41">
+              <AttributeID>Airline Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="2ef35871-6ca7-4cbf-9795-cbb362354edb">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="4ca54718-f34d-4275-be33-2a8eea757dfe">
+                    <TableID>dbo_Fact_Flight</TableID>
+                    <ColumnID>Airline_Key</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="bb760c1e-7ef1-481a-bd06-2e2ffc603cb5">
+          <CubeDimensionID>Origin Airport</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="6c46573a-7b86-4940-a9d9-175acd1e366f">
+              <AttributeID>Airport Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="9e47ca62-e947-4d36-8d9a-6220292e7fb5">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="d20d60e1-ca66-4f4a-9f17-cf3747729476">
+                    <TableID>dbo_Fact_Flight</TableID>
+                    <ColumnID>Origin_Airport_Key</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="68fdd73c-4984-4d51-b0ff-ac95853e8ecb">
+    <DataSourceViewID>Flight DW DDS</DataSourceViewID>
+  </Source>
+  <MdxScripts>
+    <MdxScript dwd:design-time-name="dea8f86c-594d-4b98-b038-13b17cec1f28">
+      <ID>MdxScript</ID>
+      <Name>MdxScript</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Commands>
+        <Command>
+          <Text>/*
+The CALCULATE command controls the aggregation of leaf cells in the cube.
+If the CALCULATE command is deleted or modified, the data within the cube is affected.
+You should edit this command only if you manually specify how the cube is aggregated.
+*/
+CALCULATE;  
+CREATE MEMBER CURRENTCUBE.[Measures].[Delay Rate Over 15m]
+ AS IIF(
+        [Measures].[Total Flights] = 0,
+        NULL,
+        [Measures].[Total Delay 15] / [Measures].[Total Flights]
+    ), 
+VISIBLE = 1;  
+
+// Thời gian delay khởi hành trung bình = (tổng thời gian delay khởi hành) / (tổng số chuyến bay)
+CREATE MEMBER CURRENTCUBE.[Measures].[Avg Departure Delay]
+AS
+    IIF(
+        [Measures].[Total Flights] = 0,
+        NULL,
+        [Measures].[Total Departure Delay] / [Measures].[Total Flights]
+    ),
+FORMAT_STRING = "#,##0.00",
+VISIBLE = 1;  
+
+// Thời gian delay đến nơi trung bình = (tổng thời gian delay đến nơi) / (tổng số chuyến bay)
+CREATE MEMBER CURRENTCUBE.[Measures].[Avg Arrival Delay]
+AS
+    IIF(
+        [Measures].[Total Flights] = 0,
+        NULL,
+        [Measures].[Total Arrival Delay] / [Measures].[Total Flights]
+    ),
+FORMAT_STRING = "#,##0.00",
+VISIBLE = 1;  
+
+// Tỉ lệ hủy chuyến = ( Tổng chuyến bay bị hủy ) / ( Tổng số chuyến bay)
+CREATE MEMBER CURRENTCUBE.[Measures].[Cancel Rate (%)]
+AS
+    IIF(
+        [Measures].[Total Flights] = 0,
+        NULL,
+        [Measures].[Total Cancelled Flights] / [Measures].[Total Flights]
+    ),
+FORMAT_STRING = "Percent",
+VISIBLE = 1;  
+
+// Tỉ lệ lý do hủy chuyến = ( Tổng chuyến bay bị hủy theo lý do ) / ( Tổng chuyến bay bị hủy )
+CREATE MEMBER CURRENTCUBE.[Measures].[Cancel Reason Rate (%)]
+AS
+    IIF(
+        [Measures].[Total Cancelled Flights] = 0,
+        NULL,
+        [Measures].[Total Cancelled Flights]
+        /
+        (
+            [Measures].[Total Cancelled Flights],
+            [Dim Cancellation Reason].[Cancel Description].[All]
+        )
+    ),
+FORMAT_STRING = "Percent",
+VISIBLE = 1;  
+
+// Tỉ lệ chuyến bay đúng giờ (OTP) = [( Tổng số chuyến bay)-( Tổng chuyến bay bị hủy )] / ( Tổng số chuyến bay)
+CREATE MEMBER CURRENTCUBE.[Measures].[OTP (%)]
+ AS IIF(
+        [Measures].[Total Flights] = 0,
+        NULL,
+        ( [Measures].[Total Flights] - [Measures].[Total Deplay Flight] )
+        / [Measures].[Total Flights]
+    ), 
+FORMAT_STRING = "Percent", 
+VISIBLE = 1  ; </Text>
+        </Command>
+      </Commands>
+    </MdxScript>
+  </MdxScripts>
+</Cube>

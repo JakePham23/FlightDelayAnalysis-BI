@@ -1,0 +1,48 @@
+﻿// Tổng số chuyến bay theo thời gian (Year -> Quarter -> Month)
+SELECT
+  [Measures].[Total Flights] ON COLUMNS, // Cột (COLUMNS): hiển thị measure "Total Flights"
+  NON EMPTY // NON EMPTY: chỉ hiển thị các tổ hợp thời gian có dữ liệu chuyến bay
+  (
+    [Dim Date].[Year].[Year].Members
+    *
+    [Dim Date].[Quarter].[Quarter].Members
+    *
+    [Dim Date].[Month].[Month].Members
+  ) ON ROWS // Hàng (ROWS): kết hợp các mức thời gian Năm – Quý – Tháng
+FROM [Flight DW DDS];
+
+// Top 5 hãng có nhiều chuyến bay nhất
+SELECT
+  TOPCOUNT( // TOPCOUNT để xếp hạng các hãng hàng không theo measure 'total flights'
+    [Dim Airline].[Airline Name].Children, // .Children để loại bỏ member 'All', chỉ lấy các hãng cụ thể.
+    5,
+    [Measures].[Total Flights]
+  ) ON ROWS,
+  [Measures].[Total Flights] ON COLUMNS
+FROM [Flight DW DDS];
+
+// Tỉ lệ chuyến bay đúng giờ (OTP) theo hãng hàng không.
+SELECT
+  [Measures].[OTP (%)] ON COLUMNS, // OTP (%) là calculated measure được định nghĩa trong cube bằng MDX.
+  [Dim Airline].[Airline Name].Children ON ROWS
+FROM [Flight DW DDS];
+
+// Tỉ lệ hủy chuyến theo nguyên nhân
+SELECT
+  [Measures].[Cancel Reason Rate (%)] ON COLUMNS,
+  [Dim Cancellation Reason].[Cancel Description].Children ON ROWS
+FROM [Flight DW DDS];
+
+// Delay trung bình theo sân bay đi
+// Truy vấn sử dụng role-playing dimension 'Origin Airport'
+SELECT
+  [Measures].[Avg Departure Delay] ON COLUMNS,
+  [Origin Airport].[Airport Name].Children ON ROWS
+FROM [Flight DW DDS];
+
+// Delay trung bình theo sân bay đến
+// Truy vấn sử dụng role-playing dimension 'Dest Airport'
+SELECT
+  [Measures].[Avg Arrival Delay] ON COLUMNS,
+  [Dest Airport].[Airport Name].Children ON ROWS
+FROM [Flight DW DDS];
